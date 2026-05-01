@@ -1,0 +1,42 @@
+[1G[0K⠙[1G[0K
+> texas-master-plumber@1.0.0 dev
+> concurrently -n api,web -c blue,green "node server/chat.mjs" "vite"
+
+[1G[0K⠙[1G[0K[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m [chat] providers (in order): CHATBOT_AI_API -> GOOGLE_API_KEY -> GEMINI_API_KEY -> replit-AI
+[34m[api][39m [chat] AI backend on http://127.0.0.1:3001
+[32m[web][39m 
+[32m[web][39m   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m941[22m[2m[0m ms[22m
+[32m[web][39m 
+[32m[web][39m   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+[32m[web][39m   [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.89.2:[1m5000[22m/[39m
+[34m[api][39m [/api/chat] CHATBOT_AI_API failed (quota/auth — cooling down 10m): {"error":{"code":429,"message":"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-lim
+[34m[api][39m [/api/chat] GOOGLE_API_KEY failed (quota/auth — cooling down 10m): {"error":{"code":400,"message":"API Key not found. Please pass a valid API key.","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","
+[34m[api][39m [/api/chat] GEMINI_API_KEY failed (quota/auth — cooling down 10m): {"error":{"code":400,"message":"API Key not found. Please pass a valid API key.","status":"INVALID_ARGUMENT","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"API_KEY_INVALID","
+[32m[web][39m [2m11:47:55 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/automation/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:55 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/expo/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:55 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/mockup-sandbox/files/index.html[22m
+[32m[web][39m [2m11:47:55 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/mockup-sandbox/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/automation/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.local/skills/artifacts/artifacts/mockup-sandbox/files/index.html[22m
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/mockup-sandbox/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/expo/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/react-vite/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/video-js/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/artifacts/artifacts/slides/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.local/skills/artifacts/artifacts/expo/files/server/templates/landing-page.html[22m
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/automation/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/expo/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: /home/runner/workspace/.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/mockup-sandbox/files/tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[32m[web][39m [2m11:47:56 AM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2m.local/skills/.tmp-artifacts-BaZgEp-te-qivPjrZJLDe/artifacts/mockup-sandbox/files/index.html[22m
+[34m[api][39m [0mnode server/chat.mjs exited with code SIGTERM[0m
+[32m[web][39m [0mvite exited with code SIGTERM[0m
+[1G[0K⠙[1G[0K[1mnpm[22m [96mnotice[39m
+[1mnpm[22m [96mnotice[39m New [31mmajor[39m version of npm available! [31m10.8.2[39m -> [34m11.13.0[39m
+[1mnpm[22m [96mnotice[39m Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.13.0[39m
+[1mnpm[22m [96mnotice[39m To update run: [4mnpm install -g npm@11.13.0[24m
+[1mnpm[22m [96mnotice[39m
+[1G[0K⠙[1G[0K

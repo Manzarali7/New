@@ -1,0 +1,41 @@
+
+> texas-master-plumber@1.0.0 dev
+> concurrently -n api,web -c blue,green "node server/chat.mjs" "vite"
+
+[1G[0K[34m[api][39m [chat] primary=user-key fallback=replit-AI
+[34m[api][39m file:///home/runner/workspace/server/chat.mjs:219
+[34m[api][39m     `[chat] AI backend on http://127.0.0.1:${PORT} (key: ${apiKey ? "set" : "MISSING"})`
+[34m[api][39m                                                            ^
+[34m[api][39m 
+[34m[api][39m ReferenceError: apiKey is not defined
+[34m[api][39m     at Server.<anonymous> [90m(file:///home/runner/workspace/[39mserver/chat.mjs:219:60[90m)[39m
+[34m[api][39m     at Server.f [90m(/home/runner/workspace/[39mnode_modules/[4monce[24m/once.js:25:25[90m)[39m
+[34m[api][39m [90m    at Object.onceWrapper (node:events:638:28)[39m
+[34m[api][39m [90m    at Server.emit (node:events:536:35)[39m
+[34m[api][39m [90m    at emitListeningNT (node:net:1951:10)[39m
+[34m[api][39m [90m    at process.processTicksAndRejections (node:internal/process/task_queues:81:21)[39m
+[34m[api][39m 
+[34m[api][39m Node.js v20.20.0
+[34m[api][39m [0mnode server/chat.mjs exited with code 1[0m
+[32m[web][39m 
+[32m[web][39m   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m222[22m[2m[0m ms[22m
+[32m[web][39m 
+[32m[web][39m   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+[32m[web][39m   [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.118.226:[1m5000[22m/[39m
+[32m[web][39m [2m5:54:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/health[39m
+[32m[web][39m Error: connect ECONNREFUSED 127.0.0.1:3001
+[32m[web][39m     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+[32m[web][39m [2m5:54:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/chat[39m
+[32m[web][39m Error: connect ECONNREFUSED 127.0.0.1:3001
+[32m[web][39m     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+[32m[web][39m [2m5:54:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/chat[39m
+[32m[web][39m Error: connect ECONNREFUSED 127.0.0.1:3001
+[32m[web][39m     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+[32m[web][39m [2m5:54:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/chat[39m
+[32m[web][39m Error: connect ECONNREFUSED 127.0.0.1:3001
+[32m[web][39m     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+[32m[web][39m [2m5:54:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/chat[39m
+[32m[web][39m Error: connect ECONNREFUSED 127.0.0.1:3001
+[32m[web][39m     at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)
+[32m[web][39m [0mvite exited with code SIGTERM[0m
+[1G[0K⠙[1G[0K

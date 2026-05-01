@@ -1,0 +1,55 @@
+
+> texas-master-plumber@1.0.0 dev
+> concurrently -n api,web -c blue,green "node server/chat.mjs" "vite"
+
+[1G[0K[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m Both GOOGLE_API_KEY and GEMINI_API_KEY are set. Using GOOGLE_API_KEY.
+[34m[api][39m [chat] providers (in order): CHATBOT_AI_API -> GOOGLE_API_KEY -> GEMINI_API_KEY -> replit-AI
+[34m[api][39m [chat] AI backend on http://127.0.0.1:3001
+[32m[web][39m 
+[32m[web][39m   [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m496[22m[2m[0m ms[22m
+[32m[web][39m 
+[32m[web][39m   [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+[32m[web][39m   [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.97.130:[1m5000[22m/[39m
+[32m[web][39m [2m4:15:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/css/layout.css?direct[22m
+[32m[web][39m [2m4:15:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/css/layout.css?direct[22m
+[32m[web][39m [2m4:16:23 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mjs/layout.js[22m
+[32m[web][39m [2m4:17:05 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mcontact.html[22m
+[32m[web][39m [2m4:17:18 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mcontact.html[22m
+[32m[web][39m [2m4:17:30 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mcontact.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/drains.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/faucets-sinks.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/gas-lines.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/preferred-brands.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/sewer-replacement.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/showers-baths.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/toilets.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-heaters.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-leak-repair.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mspecials/garbage-disposal.html[22m
+[32m[web][39m [2m4:18:38 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mspecials/water-heater-installations.html[22m
+[32m[web][39m [2m4:19:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mabout.html[22m
+[32m[web][39m [2m4:19:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mvlog.html[22m
+[32m[web][39m [2m4:19:14 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-heater-brands.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-heater-brands.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-leak-repair.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/water-heaters.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/toilets.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/showers-baths.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/sewer-replacement.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/preferred-brands.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/gas-lines.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/faucets-sinks.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mservices/drains.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mspecials/water-heater-installations.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mspecials/garbage-disposal.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mvlog/disposal-power.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mvlog/wrapping-pipes.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mvlog.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mabout.html[22m
+[32m[web][39m [2m4:19:36 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mcontact.html[22m
+[34m[api][39m [0mnode server/chat.mjs exited with code SIGTERM[0m
+[32m[web][39m [0mvite exited with code SIGTERM[0m
+[1G[0K⠙[1G[0K

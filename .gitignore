@@ -1,0 +1,26 @@
+# Environment — NEVER commit the real key
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+
+# Build output (Vite)
+dist/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Replit internals (safe to keep out)
+.replit
+.replit_integration_files
+.upm/
+.cache/
+.agents/
