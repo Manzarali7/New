@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "echo \"No build step needed — server/index.mjs serves the static site directly. Just run: npm start\"",
-    "preview": "node server/index.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
     "start": "node server/index.mjs"
   },
   "engines": {
